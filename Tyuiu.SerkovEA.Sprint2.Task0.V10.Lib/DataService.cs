@@ -7,12 +7,12 @@ namespace Tyuiu.SerkovEA.Sprint2.Task0.V10.Lib
         public bool[] GetCompareOperations(int x, int y)
         {
             bool[] res = new bool[6];
-            res[0] = x - 830 == y;
-            res[1] = x - 830 != y;
-            res[2] = x < y;
-            res[3] = y > x;
-            res[4] = x <= y;
-            res[5] = y >= x;
+            res[0] = x == y; // false
+            res[1] = x != y; // true
+            res[2] = x < y;  // false
+            res[3] = x > y;  // true
+            res[4] = x <= y; // false
+            res[5] = x >= y; // true
             return res;
         }
     }

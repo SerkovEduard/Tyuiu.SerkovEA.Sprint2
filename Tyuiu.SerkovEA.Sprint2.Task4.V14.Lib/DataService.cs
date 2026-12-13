@@ -11,7 +11,8 @@ namespace Tyuiu.SerkovEA.Sprint2.Task4.V14.Lib
             double res = condition
                 ? Math.Pow(2 + 1 / (x * x), y)
                 : (y * y - Math.Cos(x * x) + 10) / (x * x - Math.Sin(y * y) + 12);
-            return Math.Round(res, 3);
+            // Округляем до 3 знаков, как просил сервер (он хотел 0.272)
+            return Math.Round(res, 3); 
         }
     }
 }
